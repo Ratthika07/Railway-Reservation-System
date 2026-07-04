@@ -10,31 +10,31 @@ The project demonstrates the use of Object-Oriented Programming (OOP), Java Swin
 
 ## ✨ Features
 
-- 🔍 Search available trains
-- 🎫 Book tickets for multiple passengers
-- 💰 Dynamic ticket pricing
-- 💳 Payment processing simulation
-- 📍 Live train tracking simulation
-- 📄 View booked tickets
-- 👨‍💼 Admin console for train management
-- ⚠️ Custom exception handling
-- 📁 Payment transaction logging
+* 🔍 Search available trains
+* 🎫 Book tickets for multiple passengers
+* 💰 Dynamic ticket pricing
+* 💳 Payment processing simulation
+* 📍 Live train tracking simulation
+* 📄 View booked tickets
+* 👨‍💼 Admin console for train management
+* ⚠️ Custom exception handling
+* 📁 Payment transaction logging
 
 ---
 
 ## 🛠️ Technologies Used
 
-- Java
-- Java Swing
-- IntelliJ IDEA
-- Git
-- GitHub
+* Java
+* Java Swing
+* IntelliJ IDEA
+* Git
+* GitHub
 
 ---
 
 ## 📂 Project Structure
 
-```
+```text
 RailwaySystem
 │
 ├── src
@@ -44,6 +44,7 @@ RailwaySystem
 │   └── ui
 │
 ├── payment_transactions.log
+├── RailwaySystem.iml
 └── README.md
 ```
 
@@ -51,7 +52,7 @@ RailwaySystem
 
 ## 🔄 Project Workflow
 
-```
+```text
                  START
                    │
                    ▼
@@ -104,66 +105,74 @@ RailwaySystem
 
 ## 📌 Modules
 
-- Train Search
-- Ticket Booking
-- Dynamic Pricing
-- Payment Processing
-- Live Train Tracking
-- My Tickets
-- Admin Console
-- Exception Handling
-- File Handling
+* Train Search
+* Ticket Booking
+* Dynamic Pricing
+* Payment Processing
+* Live Train Tracking
+* My Tickets
+* Admin Console
+* Exception Handling
+* File Handling
 
 ---
 
 ## 🚀 How to Run
 
-1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/Petchi-0106/Railway-Reservation-System.git
+git clone https://github.com/Ratthika07/Railway-Reservation-System.git
 ```
 
-2. Open the project in **IntelliJ IDEA**.
+### 2. Open the Project
 
-3. Build the project.
+Open the project in **IntelliJ IDEA**.
 
-4. Run **MainApp.java**.
+### 3. Build the Project
 
-5. The Railway Reservation System application will start.
+Build the project using IntelliJ IDEA.
+
+### 4. Run the Application
+
+Run **MainApp.java**.
+
+### 5. Start Using the Application
+
+The Railway Reservation System application will launch successfully.
 
 ---
 
 ## 📚 Java Concepts Used
 
-- Object-Oriented Programming (OOP)
-- Inheritance
-- Encapsulation
-- Polymorphism
-- Exception Handling
-- Collections Framework
-- File Handling
-- Java Swing
-- Multithreading
-- Packages
-- UUID Generation
+* Object-Oriented Programming (OOP)
+* Inheritance
+* Encapsulation
+* Polymorphism
+* Exception Handling
+* Collections Framework
+* File Handling
+* Java Swing
+* Multithreading
+* Packages
+* UUID Generation
 
 ---
 
 ## 👥 Contributors
 
-| Name | Contribution |
-|------|--------------|
+| Name                 | Contribution                                                                          |
+| -------------------- | ------------------------------------------------------------------------------------- |
 | **Petchiammal Devi** | Project Design, Development, Implementation, Testing and GitHub Repository Management |
-| **Preethi C** | Project Design, Development, Implementation, Testing and GitHub Collaboration |
-| **Ratthika S** | Project Design, Development, Implementation, Testing and GitHub Collaboration |
+| **Preethi C**        | Project Design, Development, Implementation, Testing and GitHub Collaboration         |
+| **Ratthika S**       | Project Design, Development, Implementation, Testing and GitHub Collaboration         |
 
 ---
 
 ## 📂 GitHub Repository
 
-**Repository Link:**  
-https://github.com/Petchi-0106/Railway-Reservation-System
+**Repository Link:**
+https://github.com/Ratthika07/Railway-Reservation-System
 
 ---
 
@@ -173,4 +182,6 @@ This project was developed for academic and educational purposes.
 
 ---
 
-⭐ **Thank you for visiting our Railway Reservation System repository!**
+## ⭐ Acknowledgement
+
+Thank you for visiting the **Railway Reservation System** repository. Your interest and feedback are greatly appreciated!
